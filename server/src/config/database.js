@@ -2,8 +2,8 @@ require('dotenv').config({ path: require('path').resolve(__dirname, '../../.env'
 
 module.exports = {
   development: {
-    username: process.env.DB_USER || 'postgres',
-    password: process.env.DB_PASSWORD || 'your_strong_password_here',
+    username: process.env.DB_USER || 'kailash_vcraft',
+    password: process.env.DB_PASSWORD || 'kailash_vcraft_11',
     database: process.env.DB_NAME || 'paisa_clarity',
     host: process.env.DB_HOST || '127.0.0.1',
     port: process.env.DB_PORT || 5432,
